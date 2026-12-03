@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK Ambi-Dark 0.1.amxd",
+      "name": "Kuwa Ambi-Dark 0.1.amxd",
+      "title": "Ambi-Dark",
+      "slug": "ambi-dark",
+      "group": "sound-lab",
+      "published_before_sha256": "b41b4fb121977be1202b55f7970c437019e44142af352c637cdaf9aa4983a8f5",
+      "sha256": "5b57825ae7b22e568b8ad0cbed55ad29d20648b12ca50718ce5f847fef0323e1",
+      "bytes": 217893,
+      "repository": "kuwa-ambi-dark",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}
